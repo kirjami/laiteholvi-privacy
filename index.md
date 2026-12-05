@@ -8,7 +8,7 @@
 
 **Sovellus:** Laiteholvi (Android, paketti `fi.midestouch.laiteholvi`)
 **Kehittäjä:** Mide's Touch
-**Yhteystiedot:** [LISÄÄ SÄHKÖPOSTI TÄHÄN]
+**Yhteystiedot:** easytrail.dev@gmail.com
 **Voimassa alkaen:** 5.12.2026
 
 ### Lyhyesti
@@ -77,7 +77,7 @@ Jos sovellus joskus alkaisi käsitellä tietoja eri tavalla, tämä seloste päi
 
 ### Yhteydenotto
 
-Kysymykset tietosuojasta: [LISÄÄ SÄHKÖPOSTI TÄHÄN]
+Kysymykset tietosuojasta: easytrail.dev@gmail.com
 
 ---
 
@@ -85,7 +85,7 @@ Kysymykset tietosuojasta: [LISÄÄ SÄHKÖPOSTI TÄHÄN]
 
 **App:** Laiteholvi (Android, package `fi.midestouch.laiteholvi`)
 **Developer:** Mide's Touch
-**Contact:** [ADD EMAIL HERE]
+**Contact:** easytrail.dev@gmail.com
 **Effective:** 5 December 2026
 
 ### In short
@@ -154,4 +154,4 @@ If the app ever begins to handle data differently, this policy will be updated b
 
 ### Contact
 
-Privacy questions: [ADD EMAIL HERE]
+Privacy questions: easytrail.dev@gmail.com
